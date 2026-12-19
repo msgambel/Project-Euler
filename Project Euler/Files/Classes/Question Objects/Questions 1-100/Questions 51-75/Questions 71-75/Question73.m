@@ -37,6 +37,7 @@
   self.recommended = YES;
   self.commentCount = @"64";
   self.relevantToCS = YES;
+  self.solvableByAI = YES;
   self.attemptsCount = @"3";
   self.isChallenging = YES;
   self.isContestMath = NO;
